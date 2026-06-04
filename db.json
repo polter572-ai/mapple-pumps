@@ -1,0 +1,664 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@crm.com",
+      "password": "$2b$10$SV7WgZCXmFeAnaAkPLCO4O3I1679B1ObNpriimUyjLXXuSwL/r9VK",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "email": "polter572@gmail.com",
+      "password": "$2b$10$SV7WgZCXmFeAnaAkPLCO4O3I1679B1ObNpriimUyjLXXuSwL/r9VK",
+      "role": "admin"
+    }
+  ],
+  "leads": [
+    {
+      "id": 1,
+      "name": "Rahul Traders",
+      "company": "Rahul & Co",
+      "phone": "9876543210",
+      "email": "rahul@traders.com",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "source": "Website",
+      "status": "New",
+      "value": 250000,
+      "notes": "Interested in Polter Amaze 1HP pump",
+      "date": "2024-05-22",
+      "followUp": "2024-05-28",
+      "assignee": "Admin",
+      "person": "Rahul Sharma"
+    },
+    {
+      "id": 2,
+      "name": "Gupta Pumps",
+      "company": "Gupta Industries",
+      "phone": "9812345678",
+      "email": "gupta@pumps.com",
+      "city": "Delhi",
+      "state": "Delhi",
+      "source": "Call",
+      "status": "Contacted",
+      "value": 475000,
+      "notes": "Looking for bulk order, needs discount",
+      "date": "2024-05-23",
+      "followUp": "2024-05-30",
+      "assignee": "Admin",
+      "person": "Vijay Gupta"
+    },
+    {
+      "id": 3,
+      "name": "Shivam Electricals",
+      "company": "Shivam Elec Pvt Ltd",
+      "phone": "9898989898",
+      "email": "shivam@elec.com",
+      "city": "Agra",
+      "state": "UP",
+      "source": "Reference",
+      "status": "Follow Up",
+      "value": 390000,
+      "notes": "Demo requested at site",
+      "date": "2024-05-24",
+      "followUp": "2024-05-29",
+      "assignee": "Admin",
+      "person": "Shivam Gupta"
+    },
+    {
+      "id": 4,
+      "name": "Kamal Agencies",
+      "company": "Kamal Pvt Ltd",
+      "phone": "9911223344",
+      "email": "kamal@agencies.com",
+      "city": "Kota",
+      "state": "Rajasthan",
+      "source": "Facebook",
+      "status": "Quotation",
+      "value": 520000,
+      "notes": "Quotation sent, awaiting approval",
+      "date": "2024-05-25",
+      "followUp": "2024-06-01",
+      "assignee": "Admin",
+      "person": "Kamal Kant"
+    },
+    {
+      "id": 5,
+      "name": "Vijay Traders",
+      "company": "Vijay & Sons",
+      "phone": "9988776655",
+      "email": "vijay@traders.com",
+      "city": "Bhopal",
+      "state": "MP",
+      "source": "Walk In",
+      "status": "Won",
+      "value": 185000,
+      "notes": "Deal closed!",
+      "date": "2024-05-27",
+      "followUp": "2024-06-02",
+      "assignee": "Admin",
+      "person": "Vijay Shrivastava"
+    }
+  ],
+  "dealers": [
+    {
+      "id": 1,
+      "name": "ABC Traders",
+      "contact": "Amit Sharma",
+      "phone": "9876501234",
+      "email": "abc@traders.com",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "zone": "West",
+      "gstin": "27AAAAA0000A1Z5",
+      "status": "Active",
+      "creditLimit": 500000,
+      "balance": 180000,
+      "joinDate": "2023-01-15"
+    },
+    {
+      "id": 2,
+      "name": "Shreeji Electricals",
+      "contact": "Raj Patel",
+      "phone": "9845123456",
+      "email": "shreeji@elec.com",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "zone": "West",
+      "gstin": "24BBBBB1111B2Z4",
+      "status": "Active",
+      "creditLimit": 400000,
+      "balance": 125000,
+      "joinDate": "2023-03-10"
+    },
+    {
+      "id": 3,
+      "name": "Maha Pumps",
+      "contact": "Suresh Rao",
+      "phone": "9765432100",
+      "email": "maha@pumps.com",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "zone": "West",
+      "gstin": "27CCCCC2222C3Z3",
+      "status": "Active",
+      "creditLimit": 600000,
+      "balance": 320000,
+      "joinDate": "2022-11-20"
+    },
+    {
+      "id": 4,
+      "name": "Krishna Agencies",
+      "contact": "Krishna Das",
+      "phone": "9654321098",
+      "email": "krishna@agencies.com",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "zone": "South",
+      "gstin": "36DDDDD3333D4Z2",
+      "status": "Active",
+      "creditLimit": 350000,
+      "balance": 210000,
+      "joinDate": "2023-06-05"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Polter Amaze 1HP Pump",
+      "category": "Submersible Pumps",
+      "sku": "PLTR-AMZ-1HP",
+      "price": 11500,
+      "cost": 8000,
+      "stock": 22,
+      "minStock": 20,
+      "unit": "Pcs",
+      "hsnCode": "8413",
+      "description": "Polter Amaze Submersible Pump for Domestic & Commercial use",
+      "hp": "1HP",
+      "stage": "8-Stage"
+    },
+    {
+      "id": 2,
+      "name": "Polter A Star Openwell 3HP",
+      "category": "Openwell Submersible",
+      "sku": "PLTR-AST-3HP",
+      "price": 24500,
+      "cost": 17000,
+      "stock": 8,
+      "minStock": 15,
+      "unit": "Pcs",
+      "hsnCode": "8413",
+      "description": "Polter A Star (Openwell) Agricultural & Industrial use",
+      "hp": "3HP",
+      "stage": "10-Stage"
+    },
+    {
+      "id": 3,
+      "name": "Polter Evian 5HP Pump",
+      "category": "Submersible Pumps",
+      "sku": "PLTR-EVN-5HP",
+      "price": 38000,
+      "cost": 26000,
+      "stock": 5,
+      "minStock": 10,
+      "unit": "Pcs",
+      "hsnCode": "8413",
+      "description": "Polter Evian Submersible Pump for Agriculture & Industrial Irrigation",
+      "hp": "5HP",
+      "stage": "12-Stage"
+    },
+    {
+      "id": 4,
+      "name": "Polter Inspire 1HP Pump",
+      "category": "Self-Priming Pumps",
+      "sku": "PLTR-INS-1HP",
+      "price": 6800,
+      "cost": 4500,
+      "stock": 25,
+      "minStock": 15,
+      "unit": "Pcs",
+      "hsnCode": "8413",
+      "description": "Polter Inspire 1 HP Self-Priming Domestic Water Pump",
+      "hp": "1HP",
+      "stage": "Single Phase"
+    },
+    {
+      "id": 5,
+      "name": "Polter Jupiter 1.5HP Pump",
+      "category": "Monoblock Pumps",
+      "sku": "PLTR-JPT-1.5HP",
+      "price": 14200,
+      "cost": 9900,
+      "stock": 18,
+      "minStock": 12,
+      "unit": "Pcs",
+      "hsnCode": "8413",
+      "description": "Polter Jupiter Centrifugal Monoblock Pump (1.5 HP)",
+      "hp": "1.5HP",
+      "stage": "Three Phase"
+    },
+    {
+      "id": 6,
+      "name": "Polter Galaxy Openwell 2HP",
+      "category": "Openwell Submersible",
+      "sku": "PLTR-GLX-2HP",
+      "price": 19500,
+      "cost": 13500,
+      "stock": 10,
+      "minStock": 10,
+      "unit": "Pcs",
+      "hsnCode": "8413",
+      "description": "Polter Galaxy Openwell Domestic, Industrial & Agricultural use",
+      "hp": "2HP",
+      "stage": "8-Stage"
+    },
+    {
+      "id": 7,
+      "name": "Polter Force 1.5HP Pump",
+      "category": "Monoblock Pumps",
+      "sku": "PLTR-FRC-1.5HP",
+      "price": 13500,
+      "cost": 9200,
+      "stock": 12,
+      "minStock": 10,
+      "unit": "Pcs",
+      "hsnCode": "8413",
+      "description": "Polter Force Monoblock Domestic & Agricultural Pump (1.5 HP)",
+      "hp": "1.5HP",
+      "stage": "Single Phase"
+    },
+    {
+      "id": 8,
+      "name": "Polter Aqua Openwell 1HP",
+      "category": "Openwell Submersible",
+      "sku": "PLTR-AQU-1HP",
+      "price": 12800,
+      "cost": 8900,
+      "stock": 22,
+      "minStock": 15,
+      "unit": "Pcs",
+      "hsnCode": "8413",
+      "description": "Polter Aqua (Openwell) Domestic & Industrial Use",
+      "hp": "1HP",
+      "stage": "6-Stage"
+    }
+  ],
+  "quotations": [
+    {
+      "id": 1,
+      "quote_no": "QT-1001",
+      "qno": "QT-1001",
+      "customer": "Kamal Agencies",
+      "dealer": "ABC Traders",
+      "dealer_id": 1,
+      "product": "Polter Amaze 1HP Pump",
+      "qty": 10,
+      "rate": 11500,
+      "discount": 5,
+      "tax": 18,
+      "amount": 115000,
+      "total": 109250,
+      "status": "Sent",
+      "date": "2024-05-20",
+      "validTill": "2024-06-20",
+      "terms": "30 days payment",
+      "notes": ""
+    },
+    {
+      "id": 2,
+      "quote_no": "QT-1002",
+      "qno": "QT-1002",
+      "customer": "Gupta Pumps",
+      "dealer": "Shreeji Electricals",
+      "dealer_id": 2,
+      "product": "Polter A Star Openwell 3HP",
+      "qty": 5,
+      "rate": 24500,
+      "discount": 0,
+      "tax": 18,
+      "amount": 122500,
+      "total": 122500,
+      "status": "Approved",
+      "date": "2024-05-22",
+      "validTill": "2024-06-22",
+      "terms": "Advance 50%",
+      "notes": "Urgency order"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "ono": "ORD-1001",
+      "dealer": "ABC Traders",
+      "dealer_id": 1,
+      "customer": "Kamal Agencies",
+      "product": "Polter Amaze 1HP Pump",
+      "qty": 50,
+      "amount": 575000,
+      "status": "Production",
+      "orderDate": "2024-05-01",
+      "deliveryDate": "2024-05-24",
+      "priority": "High",
+      "notes": "Urgent delivery needed"
+    },
+    {
+      "id": 2,
+      "ono": "ORD-1002",
+      "dealer": "Shreeji Electricals",
+      "dealer_id": 2,
+      "customer": "Gupta Pumps",
+      "product": "Polter A Star Openwell 3HP",
+      "qty": 30,
+      "amount": 735000,
+      "status": "Dispatch",
+      "orderDate": "2024-05-03",
+      "deliveryDate": "2024-05-26",
+      "priority": "Medium",
+      "notes": ""
+    },
+    {
+      "id": 3,
+      "ono": "ORD-1003",
+      "dealer": "Maha Pumps",
+      "dealer_id": 3,
+      "customer": "Shivam Electricals",
+      "product": "Polter Evian 5HP Pump",
+      "qty": 20,
+      "amount": 760000,
+      "status": "Delivered",
+      "orderDate": "2024-05-05",
+      "deliveryDate": "2024-05-20",
+      "priority": "Low",
+      "notes": "Delivered on time"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "pno": "PAY-1001",
+      "payment_no": "PAY-1001",
+      "dealer": "ABC Traders",
+      "dealer_id": 1,
+      "orderId": "ORD-1001",
+      "amount": 250000,
+      "mode": "NEFT",
+      "ref": "NEFT123456789",
+      "status": "Received",
+      "date": "2024-05-15",
+      "due_date": "2024-05-15",
+      "notes": "First installment"
+    },
+    {
+      "id": 2,
+      "pno": "PAY-1002",
+      "payment_no": "PAY-1002",
+      "dealer": "Shreeji Electricals",
+      "dealer_id": 2,
+      "orderId": "ORD-1002",
+      "amount": 175000,
+      "mode": "Cheque",
+      "ref": "CHQ00987654",
+      "status": "Pending",
+      "date": "2024-05-18",
+      "due_date": "2024-05-28",
+      "notes": "Cheque in clearance"
+    },
+    {
+      "pno": "PAY-1003",
+      "payment_no": "PAY-1003",
+      "dealer": "ABC Traders",
+      "dealer_id": 1,
+      "orderId": "",
+      "amount": 25354,
+      "mode": "NEFT",
+      "ref": "",
+      "status": "Pending",
+      "date": "2026-06-04",
+      "due_date": "2026-06-14",
+      "notes": "",
+      "id": 3
+    }
+  ],
+  "dispatch": [
+    {
+      "id": 1,
+      "dno": "DSP-1001",
+      "orderId": "ORD-1002",
+      "order_id": 2,
+      "dealer": "Shreeji Electricals",
+      "product": "Polter A Star Openwell 3HP",
+      "qty": 30,
+      "vehicle": "MH12AB1234",
+      "driver": "Ramesh Kumar",
+      "phone": "9876543211",
+      "dispatchDate": "2024-05-23",
+      "dispatch_date": "2024-05-23",
+      "etaDate": "2024-05-26",
+      "status": "In Transit",
+      "notes": "",
+      "transport_name": "Ramesh Transport",
+      "lr_no": "LR-9988"
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1,
+      "category": "Transport",
+      "description": "Delivery truck Delhi to Mumbai",
+      "title": "Delivery Truck",
+      "amount": 15000,
+      "date": "2024-05-10",
+      "expense_date": "2024-05-10",
+      "payMode": "Cash",
+      "ref": "",
+      "status": "Paid",
+      "remarks": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Follow up Gupta Pumps",
+      "desc": "Call regarding bulk order pricing",
+      "dueDate": "2024-05-30",
+      "due_date": "2024-05-30",
+      "assignee": "Admin",
+      "assigned_to": "Admin",
+      "priority": "High",
+      "status": "Done",
+      "relatedTo": "Lead",
+      "relatedId": 2
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "title": "Q2 Sales Strategy",
+      "content": "Focus on South India market. Target 20 new dealers in Karnataka and Tamil Nadu.",
+      "description": "Q2 Sales guidelines",
+      "date": "2024-05-01",
+      "tag": "Strategy"
+    }
+  ],
+  "production": [],
+  "stock_movements": [
+    {
+      "product_id": 1,
+      "qty": 3,
+      "movement_type": "IN",
+      "remarks": "Manual Adjust",
+      "date": "2026-06-04",
+      "id": 1
+    },
+    {
+      "product_id": 1,
+      "qty": 5,
+      "movement_type": "IN",
+      "remarks": "Manual Adjust",
+      "date": "2026-06-04",
+      "id": 2
+    }
+  ],
+  "settings": {
+    "companyName": "Mapple Pumps Pvt Ltd",
+    "gstNo": "07AABCP8491M1Z2",
+    "address": "Nai Sarak, Delhi, 110006, India",
+    "contactEmail": "polter572@gmail.com"
+  },
+  "production_batches": [
+    {
+      "id": 1,
+      "batch_no": "PB-1001",
+      "product_id": 1,
+      "product_name": "Polter Amaze 1HP Pump",
+      "qty_target": 30,
+      "qty_completed": 18,
+      "status": "Coiling",
+      "start_date": "2026-06-01",
+      "operator_name": "Ramesh Kumar",
+      "notes": "Winding phase in progress"
+    },
+    {
+      "id": 2,
+      "batch_no": "PB-1002",
+      "product_id": 2,
+      "product_name": "Polter A Star Openwell 3HP",
+      "qty_target": 15,
+      "qty_completed": 15,
+      "status": "Completed",
+      "start_date": "2026-05-28",
+      "completed_date": "2026-06-03",
+      "operator_name": "Sohan Singh",
+      "notes": "Quality check passed, transferred to warehouse stock"
+    },
+    {
+      "id": 3,
+      "batch_no": "PB-1003",
+      "product_id": 4,
+      "product_name": "Polter Inspire 1HP Pump",
+      "qty_target": 50,
+      "qty_completed": 45,
+      "status": "Testing",
+      "start_date": "2026-06-02",
+      "operator_name": "Geeta Patel",
+      "notes": "Awaiting final flow rate validation"
+    },
+    {
+      "id": 4,
+      "batch_no": "PB-1004",
+      "product_id": 5,
+      "product_name": "Polter Jupiter 1.5HP Pump",
+      "qty_target": 25,
+      "qty_completed": 0,
+      "status": "Assembly",
+      "start_date": "2026-06-04",
+      "operator_name": "Arjun Meena",
+      "notes": "Housings are being prepared"
+    },
+    {
+      "id": 5,
+      "batch_no": "PB-257839",
+      "product_id": 2,
+      "product_name": "Polter A Star Openwell 3HP",
+      "qty_target": 20,
+      "qty_completed": 0,
+      "status": "Assembly",
+      "start_date": "2026-06-04",
+      "operator_name": "rohan",
+      "notes": ""
+    }
+  ],
+  "raw_materials": [
+    {
+      "id": 1,
+      "name": "Copper Winding Wire (Super Enamelled)",
+      "stock": 1250,
+      "unit": "Kg",
+      "minStock": 300
+    },
+    {
+      "id": 2,
+      "name": "Motor Bodies (Cast Iron/Stainless Steel)",
+      "stock": 180,
+      "unit": "Pcs",
+      "minStock": 45
+    },
+    {
+      "id": 3,
+      "name": "SS Pump Shafts (Heavy Duty)",
+      "stock": 210,
+      "unit": "Pcs",
+      "minStock": 50
+    },
+    {
+      "id": 4,
+      "name": "Bronze Impellers & Diffusers",
+      "stock": 450,
+      "unit": "Pcs",
+      "minStock": 100
+    },
+    {
+      "id": 5,
+      "name": "Ball Bearings Set (Double Shielded)",
+      "stock": 320,
+      "unit": "Sets",
+      "minStock": 80
+    },
+    {
+      "id": 6,
+      "name": "3-Core Submersible Flat Copper Cable",
+      "stock": 2500,
+      "unit": "Meters",
+      "minStock": 500
+    },
+    {
+      "id": 7,
+      "name": "Heavy Duty Electrical Capacitors (Capacitor Boxes)",
+      "stock": 400,
+      "unit": "Pcs",
+      "minStock": 100
+    },
+    {
+      "id": 8,
+      "name": "Noryl Impeller Stages & Chambers",
+      "stock": 580,
+      "unit": "Pcs",
+      "minStock": 150
+    }
+  ],
+  "raw_material_logs": [
+    {
+      "id": 1,
+      "material_id": 1,
+      "qty": 500,
+      "in_out": "IN",
+      "date": "2026-05-15",
+      "remarks": "Received from Superior Copper Corp"
+    },
+    {
+      "id": 2,
+      "material_id": 1,
+      "qty": 45,
+      "in_out": "OUT",
+      "date": "2026-05-20",
+      "remarks": "Issued for PB-1001 sub-assembly coiling"
+    },
+    {
+      "id": 3,
+      "material_id": 6,
+      "qty": 1000,
+      "in_out": "IN",
+      "date": "2026-05-22",
+      "remarks": "Bulk receipt from Finolex Warehouse"
+    },
+    {
+      "id": 4,
+      "material_id": 2,
+      "qty": 30,
+      "in_out": "OUT",
+      "date": "2026-05-25",
+      "remarks": "Motor housings assembled in workshop B"
+    }
+  ]
+}

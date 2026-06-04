@@ -1,0 +1,8 @@
+{
+  "name": "Remix: PumpCRM",
+  "description": "Full-stack Business \u0026 Manufacturing CRM integrated with Mapple Pumps catalog, featuring lead tracking, dealer boards, stock levels, and order pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
